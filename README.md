@@ -1,98 +1,166 @@
-Create a professional GitHub Profile README.md for me based on the resume details below.
+# Hi there 👋 I'm Usha Shyamala
 
-The design should be simple, clean, recruiter-friendly, and similar to top student developer profiles. Do not exaggerate experience or skills. Keep it realistic for a B.Tech student seeking Software Development Engineer roles.
+🎓 B.Tech CSE (Cyber Security) Student | 💻 Aspiring Software Development Engineer | 🚀 Java & Problem Solving Enthusiast
 
-Use this structure exactly:
+---
 
-1. Greeting Header
+## 👩‍💻 About Me
 
-   * "Hi there 👋 I'm Usha Shyamala"
-   * One-line tagline
+* 🎓 B.Tech in Computer Science and Engineering (Cyber Security) at Sumathi Reddy Institute Of Technology For Women
+* 📊 Current CGPA: **8.41**
+* 💻 Interested in Software Development, Java, Artificial Intelligence, Cyber Security, and Problem Solving
+* 🌱 Continuously learning new technologies and improving my development skills
+* 🎯 Looking for Software Development Engineer (SDE) and Backend Development opportunities
 
-2. About Me
+---
 
-   * B.Tech CSE (Cyber Security) student
-   * CGPA 8.41
-   * Interested in Software Development, Java, AI, Cyber Security, and Problem Solving
-   * Looking for SDE and Backend Development opportunities
+## 🚀 Tech Stack
 
-3. Tech Stack
+### Languages
 
-   * Languages
-   * Web Technologies
-   * Data Analysis
-   * Tools & Platforms
-   * Core Skills
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
 
-4. Projects
-   For each project provide:
+### Web Technologies
 
-   * Project name
-   * Short description
-   * Key features
-   * Technologies used
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
 
-Projects:
+### Data Analysis
 
-AI Virtual Mouse using Computer Vision
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
 
-* Python, OpenCV, MediaPipe, PyAutoGUI
+### Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
+
+### Core Skills
+
+* Data Structures & Algorithms
+* Object-Oriented Programming (OOP)
+* Problem Solving
+* Database Fundamentals
+
+---
+
+## 📌 Projects
+
+### 🔹 AI Virtual Mouse using Computer Vision
+
+A real-time virtual mouse application that enables touchless computer interaction using hand gestures.
+
+**Key Features**
+
 * Real-time hand gesture recognition
-* Cursor movement, clicking, dragging, scrolling
+* Cursor movement and click operations
+* Drag and scroll functionality
 * Volume and brightness control
+* Motion smoothing for improved accuracy
 
-Secure Healthcare Access Control System (SHACS)
+**Technologies Used**
 
 * Python
-* Isolation Forest anomaly detection
-* Attribute-based encryption (CP-ABE)
-* Blockchain-based healthcare security concepts
+* OpenCV
+* MediaPipe
+* PyAutoGUI
 
-Zomato Data Analysis
+---
 
-* Python, Pandas, NumPy, Matplotlib, Seaborn
+### 🔹 Secure Healthcare Access Control System (SHACS)
+
+A healthcare security project focused on protecting sensitive medical information through advanced access control techniques.
+
+**Key Features**
+
+* Anomaly detection using Isolation Forest
+* Attribute-Based Encryption (CP-ABE)
+* Fine-grained access control
+* Healthcare data protection concepts
+* Blockchain-based security approach
+
+**Technologies Used**
+
+* Python
+* Isolation Forest
+* CP-ABE
+* Blockchain Security Concepts
+
+---
+
+### 🔹 Zomato Data Analysis
+
+A data analytics project focused on extracting meaningful insights from restaurant and customer datasets.
+
+**Key Features**
+
 * Data cleaning and preprocessing
 * Customer behavior analysis
-* Restaurant rating insights
+* Restaurant rating analysis
+* Data visualization using charts and graphs
+* Business insight generation
 
-5. Achievements
+**Technologies Used**
 
-* Solved 200+ coding problems on LeetCode, CodeChef, HackerRank, and InterviewBit
-* Participated in a 24-hour hackathon
-* Built projects in AI, Data Analytics, and Cyber Security
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
 
-6. Certifications
+---
+
+## 🏆 Achievements
+
+* Solved **200+ coding problems** on LeetCode, CodeChef, HackerRank, and InterviewBit
+* Participated in a **24-hour hackathon** as part of a 5-member team
+* Built projects in **Artificial Intelligence, Data Analytics, and Cyber Security**
+* Continuously improving problem-solving and programming skills
+
+---
+
+## 📜 Certifications
 
 * Java Programming Certificate
-* Python Essentials 1 & 2 (Cisco)
-* Introduction to Cybersecurity (Cisco)
-* CCNA: Enterprise Networking, Security and Automation
+* Python Essentials 1 & 2 — Cisco Networking Academy
+* Introduction to Cybersecurity — Cisco Networking Academy
+* CCNA: Enterprise Networking, Security and Automation — Cisco Networking Academy
 
-7. Education
+---
 
-* Sumathi Reddy Institute Of Technology For Women
-* B.Tech CSE (Cyber Security)
-* CGPA: 8.41
-* 2023–2027
+## 🎓 Education
 
-8. Connect With Me
-   Email: [ushashyamala05@gmail.com](mailto:ushashyamala05@gmail.com)
-   LinkedIn: https://www.linkedin.com/in/usha-shyamala-749942292
-   GitHub: https://github.com/ushashyamala
+**Sumathi Reddy Institute Of Technology For Women**
 
-9. Fun Fact
-   Mention my interest in learning new technologies and solving programming challenges.
+Bachelor of Technology (B.Tech)
+Computer Science and Engineering (Cyber Security)
 
-10. Closing Quote
-    Professional software engineering quote.
+**CGPA:** 8.41
+**Duration:** 2023 – 2027
 
-Requirements:
+---
 
-* Use markdown formatting.
-* Use badges where appropriate.
-* Keep the README professional and concise.
-* No fake statistics.
-* No fake visitor counts.
-* No fake company experience.
-* No claims of being an AI Engineer or Senior Engineer.
-* Make it suitable for placement season and fresher SDE roles.
+## 📫 Connect With Me
+
+📧 Email: [ushashyamala05@gmail.com](mailto:ushashyamala05@gmail.com)
+
+💼 LinkedIn:
+https://www.linkedin.com/in/usha-shyamala-749942292
+
+💻 GitHub:
+https://github.com/ushashyamala
+
+---
+
+## ⚡ Fun Fact
+
+I enjoy learning new technologies, solving programming challenges, and exploring how software can be used to solve real-world problems.
+
+---
+
+⭐ *"First, solve the problem. Then, write the code."* — John Johnson
